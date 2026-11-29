@@ -50,11 +50,11 @@ function displayArticles() {
         // Gérer le cas où l'url de l'image n'est pas disponible
         const image_url = article.image_url || "https://placehold.co/400x200";
         // Formater la date avec gestion des erreurs
-        let formattedDate = "Date inconnue";
+        let formattedDate = "Unknown Date";
         if (article.date) {
             const dateObj = new Date(article.date);
             if (!isNaN(dateObj.getTime())) {
-                formattedDate = dateObj.toLocaleString('fr-FR', {
+                formattedDate = dateObj.toLocaleString('en-EN', {
                     day: 'numeric',
                     month: 'long',
                     year: 'numeric',
@@ -92,11 +92,11 @@ function showDetail(article){
     const image_url = article.image_url || "https://placehold.co/800x400";
 
     // Formater la date avec gestion des erreurs
-    let formattedDate = "Date inconnue";
+    let formattedDate = "Unknown date";
     if (article.date) {
         const dateObj = new Date(article.date);
         if (!isNaN(dateObj.getTime())) {
-            formattedDate = dateObj.toLocaleString('fr-FR', {
+            formattedDate = dateObj.toLocaleString('en-EN', {
                 day: 'numeric',
                 month: 'long',
                 year: 'numeric',
@@ -107,7 +107,7 @@ function showDetail(article){
     }
 
     let articleOverviewData = `
-        <button type="button" id="back-btn">Retour</button>
+        <button type="button" id="back-btn">Back</button>
         <h3><a href="${article.url}">Click here to read the article</a></h3>
         <h1 class="article-title-detail">${article.title}</h1>
         <div class="article-date-detail">${formattedDate}</div>
