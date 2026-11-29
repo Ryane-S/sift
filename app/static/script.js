@@ -72,7 +72,7 @@ function displayArticles() {
             <div class="article-category">${article.category}</div>
             <h2 class="article-title">${article.title}</h2>
             <p>
-                ${article.description || "Pas de description disponible."}
+                ${article.description || "Description not available."}
             </p>
         </article>
         `
@@ -114,7 +114,7 @@ function showDetail(article){
         <img src="${image_url}" alt="${article.title}" class="article-img-detail">
         <h2 class="article-summary">Summary</h2>
         <p>
-            ${article.summary || "Résumé non disponible."}
+            ${article.summary || "Summary not available."}
         </p>
     `
 
